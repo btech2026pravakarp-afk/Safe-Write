@@ -1,0 +1,6 @@
+order_id,customer,amount
+1001,Aarav,499.00
+1002,Diya,1299.50
+1003,Rohan,250.00
+1101,Meera,450.00
+1102,Arjun,899.99

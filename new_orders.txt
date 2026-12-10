@@ -1,0 +1,3 @@
+order_id,customer,amount
+2001,Anaya,650.00
+2002,Kabir,125.50
