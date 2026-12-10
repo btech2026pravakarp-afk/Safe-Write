@@ -15,15 +15,7 @@ SafeWrite_Order_Processing_Project/
 ├── orders.bak                 # Created automatically when a batch runs
 ├── new_orders.txt             # File you can edit for your own batch
 ├── README.md                  # Setup and running instructions
-├── PROJECT_EXPLANATION.md     # Easy explanation and viva preparation
-│
-├── examples/
-│   ├── typical_batch.txt      # Normal valid orders
-│   ├── boundary_batch.txt     # Includes amount = 0
-│   └── invalid_batch.txt      # Includes a negative amount
-│
-└── tests/
-    └── test_order_processor.py # Automated tests
+
 ```
 
 `orders.bak` is generated automatically. It does not need to be created manually.
