@@ -15,7 +15,9 @@ SafeWrite_Order_Processing_Project/
 ├── orders.bak                 # Created automatically when a batch runs
 ├── new_orders.txt             # File you can edit for your own batch
 ├── README.md                  # Setup and running instructions
-
+├── boundary_batch.txt
+├── invalid_batch.txt
+├── typical_batch.txt
 ```
 
 `orders.bak` is generated automatically. It does not need to be created manually.
