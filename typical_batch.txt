@@ -1,0 +1,3 @@
+order_id,customer,amount
+1101,Meera,450.00
+1102,Arjun,899.99

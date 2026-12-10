@@ -1,0 +1,3 @@
+order_id,customer,amount
+1201,Ishita,0
+1202,Dev,999999.99

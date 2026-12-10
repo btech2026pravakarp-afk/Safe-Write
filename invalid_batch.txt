@@ -1,0 +1,4 @@
+order_id,customer,amount
+1301,Sana,350.00
+1302,Vihaan,-25.00
+1303,Tara,700.00
